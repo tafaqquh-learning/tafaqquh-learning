@@ -1,0 +1,6 @@
+{
+  "name": "TAFAQQUH – Interactive Fiqih Learning Adventure",
+  "description": "Media pembelajaran interaktif Fiqih jenjang Madrasah Aliyah (MA) dengan konsep petualangan fantasi Islami, ruang materi berdalil, video pembelajaran, tiga game edukatif, kuis evaluasi, dan pelacakan progres belajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
